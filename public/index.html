@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-Commerce Store</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://js.stripe.com/v3/"></script>
+</head>
+<body>
+    <header>
+        <div class="logo">Timeless</div>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="catalog.html">Catalog</a>
+            <a href="admin.html">Admin</a>
+            <a href="orders.html">My Orders</a>
+            <a href="cart.html" class="cart-link">Cart (<span id="cartCount">0</span>)</a>
+        </nav>
+        <div class="search-bar">
+            <input type="text" id="searchInput" placeholder="Search products...">
+            <button onclick="searchProducts()">Search</button>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <h1>Welcome to Timeless!</h1>
+            <p>Find the best products at unbeatable prices.</p>
+            <a href="catalog.html" class="btn">Start Shopping</a>
+        </section>
+
+        <section id="featured-products">
+            <h2>Featured Products</h2>
+            <div class="product-grid" id="productGrid">
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Timeless. All rights reserved.</p>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>

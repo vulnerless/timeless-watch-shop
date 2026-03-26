@@ -1,0 +1,28 @@
+version: "3.8"
+services:
+  backend:
+    build: .
+    ports:
+      - "5005:5005"
+    env_file:
+      - .env
+    depends_on:
+      - mongodb
+    networks:
+      - ecommerce-network
+
+  mongodb:
+    image: mongo:latest
+    ports:
+      - "27017:27017"
+    volumes:
+      - mongo-data:/data/db
+    networks:
+      - ecommerce-network
+
+volumes:
+  mongo-data:
+
+networks:
+  ecommerce-network:
+    driver: bridge
